@@ -1,0 +1,8 @@
+- City aliases were case-sensitive; city normalization now ignores case.
+- Experience ranges used the last number; min_years now uses the first (lowest) number.
+- Duplicate keys were case-sensitive; company, title and normalized city are compared case-insensitively.
+- Duplicate URLs are canonicalized to ignore common tracking parameters.
+- Added search() with city, role substring and fresher filters, sorted newest first.
+- Added a dependency-free GET /jobs JSON API in app.py.
+- Kept the supplied tests and fictional dataset unchanged.
+- Discarded adding a framework dependency; Python's standard-library HTTP server is sufficient.
